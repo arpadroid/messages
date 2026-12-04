@@ -24,6 +24,7 @@ class Messages extends List {
             className: 'arpaMessages',
             renderMode: 'minimal',
             hasResource: true,
+            hasNoItems: false,
             prependNewMessages: true,
             attributes: {
                 role: 'list'
