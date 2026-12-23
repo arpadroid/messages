@@ -11,6 +11,8 @@ const html = String.raw;
 class Message extends ListItem {
     /** @type {MessageConfigType} */
     _config = this._config;
+    /** @type {ReturnType<typeof setTimeout> | undefined} */
+    timeout;
 
     /**
      * Returns the default config.
