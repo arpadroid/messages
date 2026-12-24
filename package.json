@@ -32,7 +32,7 @@
         "dist/themes/default/default.min.css",
         "dist/themes/dark/dark.min.css",
         "dist/themes/mobile/mobile.min.css",
-        "src/arpadroid.config.js",
+        "src",
         "custom-elements.json",
         "README.md",
         "CHANGELOG.md",
@@ -73,7 +73,14 @@
         "access": "public"
     },
     "devDependencies": {
+        "@arpadroid/i18n": "^1.0.8",
+        "@arpadroid/lists": "^0.0.1",
         "@arpadroid/module": "file:../module",
+        "@arpadroid/resources": "^0.0.2",
+        "@arpadroid/signals": "^0.0.2",
+        "@arpadroid/tools": "^0.1.2",
+        "@arpadroid/tools-iso": "^0.0.4",
+        "@arpadroid/ui": "^0.0.2",
         "@babel/preset-env": "^8.1.5"
     },
     "peerDependencies": {
