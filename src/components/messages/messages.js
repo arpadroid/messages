@@ -1,6 +1,6 @@
 /**
- * @typedef {import('./messages.types').MessagesConfigType} MessagesConfigType
- * @typedef {import('../message/message.types').MessageConfigType} MessageConfigType
+ * @typedef {import('./messages.types.js').MessagesConfigType} MessagesConfigType
+ * @typedef {import('../message/message.types.js').MessageConfigType} MessageConfigType
  * @typedef {import('../message/message.js').default} Message
  * @typedef {import('@arpadroid/resources').ListResourceItemType} MessageType
  * @typedef {import('@arpadroid/tools').AbstractContentInterface} AbstractContentInterface

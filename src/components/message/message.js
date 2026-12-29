@@ -1,5 +1,5 @@
 /**
- * @typedef {import('./message.types').MessageConfigType} MessageConfigType
+ * @typedef {import('./message.types.js').MessageConfigType} MessageConfigType
  * @typedef {import('../messages/messages.js').default} MessagesComponent
  * @typedef {import('@arpadroid/ui').TruncateText} TruncateText
  * @typedef {import('@arpadroid/ui').Button} Button
