@@ -4,9 +4,23 @@
 ![node version](https://img.shields.io/badge/node-%3E%3D22.22.0-lightyellow)
 ![npm version](https://img.shields.io/badge/npm-%3E%3D10.9.3-pink)
 
-> **_Links:_** 🌐 [Repository](https://github.com/arpadroid/messages) | 📝 [Changelog](CHANGELOG.md) | 🐛 [Issues](https://github.com/arpadroid/messages/issues) | 🤝 [Contributing](#contributing)
+> **_Links:_** 🌐 [Repository](https://github.com/arpadroid/messages) | 📝 [Changelog](CHANGELOG.md) | 🐛 [Issues](https://github.com/arpadroid/messages/issues) | 📋 [Custom Elements](custom-elements.json) | 🤝 [Contributing](#contributing)
 
 Web components for rendering and managing user messages and notifications. The package ships a browser ESM bundle, TypeScript declarations, themes, translations, and a custom-elements manifest.
+
+<details class="toc">
+<summary><strong>📑 Table Of Contents</strong></summary>
+
+- [Features](#-features)
+- [Installation](#installation)
+- [Quick Start](#-quick-start)
+- [Public API](#-public-api)
+- [Module Format and Types](#-module-format-and-types)
+- [Development](#-development)
+- [Contributing](#contributing)
+- [License](#-license)
+
+</details>
 
 ## ✨ Features
 
@@ -59,7 +73,14 @@ The same components can be declared directly in HTML:
 Import classes from the root entry when application code needs to instantiate or type-check them:
 
 ```javascript
-import { Messages, Message, InfoMessage, SuccessMessage, WarningMessage, ErrorMessage } from '@arpadroid/messages';
+import {
+    Messages,
+    Message,
+    InfoMessage,
+    SuccessMessage,
+    WarningMessage,
+    ErrorMessage
+} from '@arpadroid/messages';
 
 customElements.get('arpa-messages'); // Messages
 customElements.get('arpa-message'); // Message
